@@ -235,20 +235,20 @@
    "methodology": "normalized"
   },
   "0y": {
-   "current": 41.38058,
-   "7daysAgo": 41.18402,
-   "30daysAgo": 38.34441,
-   "60daysAgo": 38.1896,
-   "90daysAgo": 38.05023,
+   "current": 41.37124,
+   "7daysAgo": 41.38058,
+   "30daysAgo": 41.38058,
+   "60daysAgo": 38.34441,
+   "90daysAgo": 38.1896,
    "currency": "EUR",
    "methodology": "normalized"
   },
   "+1y": {
-   "current": 56.94492,
-   "7daysAgo": 56.43974,
-   "30daysAgo": 51.73157,
-   "60daysAgo": 51.70991,
-   "90daysAgo": 51.08756,
+   "current": 56.9816,
+   "7daysAgo": 56.94492,
+   "30daysAgo": 56.94492,
+   "60daysAgo": 51.73157,
+   "90daysAgo": 51.70991,
    "currency": "EUR",
    "methodology": "normalized"
   }
@@ -263,12 +263,12 @@
    "indexTrend": 0.275
   },
   "0y": {
-   "stockTrend": 0.6746,
-   "indexTrend": 0.33740002
+   "stockTrend": 0.6743,
+   "indexTrend": 0.338
   },
   "+1y": {
-   "stockTrend": 0.3761,
-   "indexTrend": 0.16780001
+   "stockTrend": 0.3773,
+   "indexTrend": 0.1675
   },
   "LTG": {
    "stockTrend": null,

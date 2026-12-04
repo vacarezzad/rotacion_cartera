@@ -1,0 +1,31 @@
+puesto,ticker,score,E4,sorpresa_%,ret_3m,dist_max_52s,en_cartera,semaforo,contexto
+1,MRNA,0.95,0.917,50.0,0.6521798566594967,-0.0856505315985131,✅,🔴,Calidad contable baja (SEC EDGAR); Analistas bajan el EPS estimado 12% en 30 días; Sin ganancias esperadas (P/E forward negativo); Margen operativo negativo; Precio objetivo de consenso 32% debajo del precio actual
+2,INTC,0.891,0.883,30.29,-0.312097715983369,-0.5525755633237468,✅,🟡,Precio objetivo de consenso 41% arriba del precio actual
+3,AMD,0.871,0.9,7.44,0.07512712359586882,-0.24481844439948497,✅,🟢,Analistas suben el EPS estimado 10% en 30 días; Precio objetivo de consenso 32% arriba del precio actual
+4,ORCL,0.848,0.85,10.45,-0.2983102197501567,-0.5629081891123853,✅,🟡,Precio objetivo de consenso 119% arriba del precio actual; Presenta balance el 14/12/2026
+5,MRVL,0.818,0.967,0.82,-0.22671418931544773,-0.489539177871988,✅,🟢,Calidad contable alta (SEC EDGAR); Analistas suben el EPS estimado 18% en 30 días; Precio objetivo de consenso 59% arriba del precio actual
+6,GLOB,0.809,0.967,0.24,0.13829001924609763,-0.35500631027954377,,🟡,
+7,UNH,0.707,0.575,13.26,-0.08912802567680744,-0.16304570390717665,,🟡,Calidad contable baja (SEC EDGAR); Precio objetivo de consenso 31% arriba del precio actual
+8,PBR,0.684,0.733,2.52,-0.19648951730862996,-0.3700305810397554,,🟡,Precio objetivo de consenso 30% arriba del precio actual
+9,NVDA,0.655,0.533,8.27,-0.3391139767441431,-0.369626087767554,,🟢,Calidad contable alta (SEC EDGAR); Analistas suben el EPS estimado 4% en 30 días; Precio objetivo de consenso 59% arriba del precio actual
+10,IBM,0.643,0.583,2.71,0.17834421877034679,-0.15392545886196163,,🔴,Precio objetivo de consenso 5% debajo del precio actual
+11,VIST,0.636,0.783,-7.29,-0.31711566389068935,-0.35709777917981067,,🟢,Analistas suben el EPS estimado 18% en 30 días; Precio objetivo de consenso 77% arriba del precio actual
+12,MELI,0.62,0.733,-4.75,-0.24839535440653415,-0.3479346448801742,,🟡,Calidad contable alta (SEC EDGAR); Analistas bajan el EPS estimado 6% en 30 días; Precio objetivo de consenso 44% arriba del precio actual
+13,ASML,0.614,0.45,9.86,-0.16776009990402074,-0.3104607767615115,,🟡,Precio objetivo de consenso 51% arriba del precio actual
+14,META,0.543,0.675,-29.33,0.02837041901574877,-0.1930066124677805,,🟡,Precio objetivo de consenso 35% arriba del precio actual
+15,WMT,0.5,0.433,2.16,0.1625161716014789,-0.05855628247631617,,🟡,
+16,TSM,0.448,0.417,1.67,-0.09580391038167835,-0.2259160204013838,,🟡,Precio objetivo de consenso 57% arriba del precio actual
+17,MSFT,0.436,0.358,3.59,-0.08254464581426824,-0.15794830397666648,,🟢,Calidad contable alta (SEC EDGAR); Precio objetivo de consenso 36% arriba del precio actual
+18,GOOGL,0.434,0.5,-29.54,-0.1476947861948582,-0.27457194029705256,,🟡,Precio objetivo de consenso 35% arriba del precio actual
+19,AVGO,0.407,0.383,1.74,-0.034867992485489996,-0.2830697423750985,,🟢,Calidad contable alta (SEC EDGAR); Precio objetivo de consenso 51% arriba del precio actual; Presenta balance el 09/12/2026
+20,AMZN,0.379,0.4,-3.47,-0.00046348011889107976,-0.08886694943150653,,🟡,
+21,QQQ,0.35,0.3,,-0.062437591529453496,-0.11518311232649348,,⚪,ETF
+22,TSLA,0.35,0.25,6.4,0.12857033143675545,-0.1329305020318189,,🔴,Calidad contable baja (SEC EDGAR); Precio objetivo de consenso 1% debajo del precio actual
+23,JPM,0.312,0.342,-3.24,-0.10923324791371325,-0.11684374759781557,,🟡,
+24,AAPL,0.291,0.233,5.8,0.057595974469935474,-0.03260445893501385,,🔴,Calidad contable baja (SEC EDGAR); Analistas bajan el EPS estimado 2% en 30 días
+25,GLD,0.288,0.25,,-0.1643020667829408,-0.30869124592084596,,⚪,ETF
+26,PEP,0.229,0.233,1.95,0.007001486480342267,-0.1568021958754915,,🟡,
+27,BABA,0.227,0.267,-26.53,-0.21956887969893346,-0.5029834010186652,,🟡,Precio objetivo de consenso 81% arriba del precio actual
+28,MCD,0.22,0.2,5.63,0.08986431193194955,-0.15408372224258937,,🟡,
+29,KO,0.177,0.183,3.3,0.08035145126227539,-0.041245662988493415,,🟡,
+30,V,0.164,0.2,1.14,0.1382879465788196,-0.01246871590731602,,🟡,

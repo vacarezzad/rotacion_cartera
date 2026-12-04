@@ -218,37 +218,37 @@
  "eps_trend": {
   "0q": {
    "current": 15.18461,
-   "7daysAgo": 15.00699,
+   "7daysAgo": 15.18461,
    "30daysAgo": 14.77419,
    "60daysAgo": 14.6642,
-   "90daysAgo": 14.86314,
+   "90daysAgo": 14.8678,
    "currency": "CNY",
    "methodology": "normalized"
   },
   "+1q": {
    "current": 11.5624,
-   "7daysAgo": 10.70672,
+   "7daysAgo": 11.5624,
    "30daysAgo": 10.92885,
    "60daysAgo": 10.92645,
-   "90daysAgo": 11.18688,
+   "90daysAgo": 11.12888,
    "currency": "CNY",
    "methodology": "normalized"
   },
   "0y": {
    "current": 43.69325,
-   "7daysAgo": 44.2488,
-   "30daysAgo": 44.45182,
-   "60daysAgo": 43.98268,
-   "90daysAgo": 44.51202,
+   "7daysAgo": 43.69325,
+   "30daysAgo": 44.5561,
+   "60daysAgo": 44.07101,
+   "90daysAgo": 44.49445,
    "currency": "CNY",
    "methodology": "normalized"
   },
   "+1y": {
    "current": 61.08442,
-   "7daysAgo": 61.65126,
-   "30daysAgo": 62.05017,
-   "60daysAgo": 61.67195,
-   "90daysAgo": 62.70015,
+   "7daysAgo": 61.08442,
+   "30daysAgo": 62.0968,
+   "60daysAgo": 61.89161,
+   "90daysAgo": 62.72695,
    "currency": "CNY",
    "methodology": "normalized"
   }
@@ -264,11 +264,11 @@
   },
   "0y": {
    "stockTrend": 0.6303,
-   "indexTrend": 0.33740002
+   "indexTrend": 0.338
   },
   "+1y": {
    "stockTrend": 0.398,
-   "indexTrend": 0.16780001
+   "indexTrend": 0.1675
   },
   "LTG": {
    "stockTrend": null,

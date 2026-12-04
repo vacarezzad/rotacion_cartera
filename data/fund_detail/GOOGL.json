@@ -225,37 +225,37 @@
  "eps_trend": {
   "0q": {
    "current": 3.19133,
-   "7daysAgo": 3.21346,
-   "30daysAgo": 3.34602,
-   "60daysAgo": 3.34037,
+   "7daysAgo": 3.19133,
+   "30daysAgo": 3.20149,
+   "60daysAgo": 3.34971,
    "90daysAgo": 3.33268,
    "currency": "USD",
    "methodology": "gaap"
   },
   "+1q": {
-   "current": 3.33221,
-   "7daysAgo": 3.33263,
-   "30daysAgo": 3.41786,
-   "60daysAgo": 3.4211,
+   "current": 3.32246,
+   "7daysAgo": 3.33221,
+   "30daysAgo": 3.33263,
+   "60daysAgo": 3.4391,
    "90daysAgo": 3.40486,
    "currency": "USD",
    "methodology": "gaap"
   },
   "0y": {
-   "current": 19.53935,
-   "7daysAgo": 19.5759,
-   "30daysAgo": 20.60065,
-   "60daysAgo": 20.62484,
-   "90daysAgo": 20.59812,
+   "current": 19.53874,
+   "7daysAgo": 19.53935,
+   "30daysAgo": 19.54988,
+   "60daysAgo": 20.63321,
+   "90daysAgo": 20.60302,
    "currency": "USD",
    "methodology": "gaap"
   },
   "+1y": {
-   "current": 14.89727,
-   "7daysAgo": 14.93162,
-   "30daysAgo": 15.14796,
-   "60daysAgo": 14.9221,
-   "90daysAgo": 14.83929,
+   "current": 14.89708,
+   "7daysAgo": 14.89727,
+   "30daysAgo": 14.95375,
+   "60daysAgo": 14.9494,
+   "90daysAgo": 14.85493,
    "currency": "USD",
    "methodology": "gaap"
   }
@@ -270,12 +270,12 @@
    "indexTrend": 0.275
   },
   "0y": {
-   "stockTrend": 0.21090001,
-   "indexTrend": 0.33740002
+   "stockTrend": 0.19049999,
+   "indexTrend": 0.338
   },
   "+1y": {
-   "stockTrend": 0.1685,
-   "indexTrend": 0.16780001
+   "stockTrend": 0.1972,
+   "indexTrend": 0.1675
   },
   "LTG": {
    "stockTrend": null,

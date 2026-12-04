@@ -233,7 +233,7 @@
    "methodology": "normalized"
   },
   "+1q": {
-   "current": 5.20335,
+   "current": 5.21602,
    "7daysAgo": 5.19402,
    "30daysAgo": 5.19402,
    "60daysAgo": 4.96747,
@@ -251,7 +251,7 @@
    "methodology": "normalized"
   },
   "+1y": {
-   "current": 23.34824,
+   "current": 23.41529,
    "7daysAgo": 23.38529,
    "30daysAgo": 23.38529,
    "60daysAgo": 21.91887,
@@ -266,16 +266,16 @@
    "indexTrend": 0.3042
   },
   "+1q": {
-   "stockTrend": 0.4909,
+   "stockTrend": 0.4946,
    "indexTrend": 0.275
   },
   "0y": {
    "stockTrend": 0.6436,
-   "indexTrend": 0.33740002
+   "indexTrend": 0.338
   },
   "+1y": {
-   "stockTrend": 0.3339,
-   "indexTrend": 0.16780001
+   "stockTrend": 0.3377,
+   "indexTrend": 0.1675
   },
   "LTG": {
    "stockTrend": null,

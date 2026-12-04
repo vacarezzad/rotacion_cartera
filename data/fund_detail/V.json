@@ -224,36 +224,36 @@
  },
  "eps_trend": {
   "0q": {
-   "current": 3.62965,
+   "current": 3.62522,
    "7daysAgo": 3.62965,
-   "30daysAgo": 3.6247,
-   "60daysAgo": 3.6281,
-   "90daysAgo": 3.62703,
+   "30daysAgo": 3.62965,
+   "60daysAgo": 3.62739,
+   "90daysAgo": 3.6281,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1q": {
-   "current": 3.62468,
+   "current": 3.6234,
    "7daysAgo": 3.62468,
-   "30daysAgo": 3.66686,
-   "60daysAgo": 3.67377,
+   "30daysAgo": 3.6255,
+   "60daysAgo": 3.67413,
    "90daysAgo": 3.67377,
    "currency": "USD",
    "methodology": "normalized"
   },
   "0y": {
-   "current": 15.0349,
-   "7daysAgo": 15.03424,
-   "30daysAgo": 15.02338,
+   "current": 15.02928,
+   "7daysAgo": 15.0349,
+   "30daysAgo": 15.02327,
    "60daysAgo": 15.0043,
    "90daysAgo": 15.0043,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1y": {
-   "current": 17.13258,
-   "7daysAgo": 17.1404,
-   "30daysAgo": 17.04383,
+   "current": 17.1439,
+   "7daysAgo": 17.13258,
+   "30daysAgo": 17.1297,
    "60daysAgo": 17.03797,
    "90daysAgo": 17.03797,
    "currency": "USD",
@@ -262,20 +262,20 @@
  },
  "growth_estimates": {
   "0q": {
-   "stockTrend": 0.145,
+   "stockTrend": 0.1436,
    "indexTrend": 0.3042
   },
   "+1q": {
-   "stockTrend": 0.0951,
+   "stockTrend": 0.0947,
    "indexTrend": 0.275
   },
   "0y": {
-   "stockTrend": 0.133,
-   "indexTrend": 0.33740002
+   "stockTrend": 0.13260001,
+   "indexTrend": 0.338
   },
   "+1y": {
-   "stockTrend": 0.13949999,
-   "indexTrend": 0.16780001
+   "stockTrend": 0.1407,
+   "indexTrend": 0.1675
   },
   "LTG": {
    "stockTrend": null,

@@ -6,9 +6,9 @@
    "Surprise(%)": null
   },
   "2026-11-17 16:00:00-05:00": {
-   "EPS Estimate": 2.47,
+   "EPS Estimate": 2.48,
    "Reported EPS": 2.68,
-   "Surprise(%)": 8.36
+   "Surprise(%)": 8.27
   },
   "2026-08-26 16:00:00-04:00": {
    "EPS Estimate": 2.09,
@@ -225,28 +225,28 @@
  "eps_trend": {
   "0q": {
    "current": 2.87956,
-   "7daysAgo": 2.7613,
+   "7daysAgo": 2.87956,
    "30daysAgo": 2.74622,
-   "60daysAgo": 2.74295,
-   "90daysAgo": 2.70696,
+   "60daysAgo": 2.74222,
+   "90daysAgo": 2.74567,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1q": {
-   "current": 3.32477,
-   "7daysAgo": 3.20634,
+   "current": 3.31593,
+   "7daysAgo": 3.32477,
    "30daysAgo": 3.20003,
-   "60daysAgo": 3.17003,
-   "90daysAgo": 2.89156,
+   "60daysAgo": 3.1726,
+   "90daysAgo": 3.17503,
    "currency": "USD",
    "methodology": "normalized"
   },
   "0y": {
-   "current": 9.67246,
-   "7daysAgo": 9.68192,
+   "current": 9.65616,
+   "7daysAgo": 9.65616,
    "30daysAgo": 9.31242,
-   "60daysAgo": 9.30713,
-   "90daysAgo": 9.29903,
+   "60daysAgo": 9.30732,
+   "90daysAgo": 9.30741,
    "currency": "USD",
    "methodology": "normalized"
   },
@@ -266,16 +266,16 @@
    "indexTrend": 0.3042
   },
   "+1q": {
-   "stockTrend": 0.77800006,
+   "stockTrend": 0.7732,
    "indexTrend": 0.275
   },
   "0y": {
-   "stockTrend": 1.0278,
-   "indexTrend": 0.33740002
+   "stockTrend": 1.0244,
+   "indexTrend": 0.338
   },
   "+1y": {
-   "stockTrend": 0.7168,
-   "indexTrend": 0.16780001
+   "stockTrend": 0.71970004,
+   "indexTrend": 0.1675
   },
   "LTG": {
    "stockTrend": null,
