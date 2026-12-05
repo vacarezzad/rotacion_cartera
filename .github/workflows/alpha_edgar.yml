@@ -1,0 +1,31 @@
+name: Alpha - EDGAR universo S&P 500 histórico (temporal, para estrategias_trading)
+
+on:
+  push:
+    branches: [claude/project-thread-97vfjc]
+    paths: ["alpha_edgar/scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  edgar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --no-cache-dir pandas pyarrow requests
+      - name: EDGAR
+        env:
+          SEC_UA: ${{ secrets.SEC_UA }}
+        run: python -u alpha_edgar/scripts/dl_research_data.py edgar 2>&1 | tee alpha_edgar/data/dl_log.txt
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add alpha_edgar/data
+          git diff --cached --quiet || git commit -m "alpha: edgar [skip ci]"
+          git push origin HEAD:${GITHUB_REF_NAME}
