@@ -1,0 +1,20 @@
+== edgar
+edgar: tickers con CIK 844
+  0/844 filas 5582
+  404 https://data.sec.gov/api/xbrl/companyfacts/CIK0001636289.json
+  404 https://data.sec.gov/api/xbrl/companyfacts/CIK0001636289.json
+  100/844 filas 347060
+  200/844 filas 700296
+  404 https://data.sec.gov/api/xbrl/companyfacts/CIK0001041130.json
+  404 https://data.sec.gov/api/xbrl/companyfacts/CIK0001041130.json
+  300/844 filas 1062344
+  404 https://data.sec.gov/api/xbrl/companyfacts/CIK0001103838.json
+  404 https://data.sec.gov/api/xbrl/companyfacts/CIK0001103838.json
+  400/844 filas 1409779
+  500/844 filas 1786751
+  600/844 filas 2139821
+  404 https://data.sec.gov/api/xbrl/companyfacts/CIK0000884394.json
+  404 https://data.sec.gov/api/xbrl/companyfacts/CIK0000884394.json
+  700/844 filas 2447465
+  800/844 filas 2791790
+edgar filas 2959207
