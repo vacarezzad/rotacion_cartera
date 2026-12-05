@@ -21,7 +21,10 @@ jobs:
       - name: EDGAR
         env:
           SEC_UA: ${{ secrets.SEC_UA }}
-        run: python -u alpha_edgar/scripts/dl_research_data.py edgar 2>&1 | tee alpha_edgar/data/dl_log.txt
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          [ -f alpha_edgar/data/edgar.parquet ] || python -u alpha_edgar/scripts/dl_research_data.py edgar 2>&1 | tee alpha_edgar/data/dl_log.txt
+          python -u alpha_edgar/scripts/dl_extra.py 2>&1 | tee alpha_edgar/data/dl_extra_log.txt
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
