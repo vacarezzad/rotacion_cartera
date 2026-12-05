@@ -1,0 +1,9 @@
+supabase filas 232582 63
+bls ok 1948 REQUEST_SUCCEEDED
+bls ok 1958 REQUEST_SUCCEEDED
+bls ok 1968 REQUEST_SUCCEEDED
+bls ok 1978 REQUEST_SUCCEEDED
+bls ok 1988 REQUEST_SUCCEEDED
+bls ok 1998 REQUEST_SUCCEEDED
+bls ok 2008 REQUEST_SUCCEEDED
+bls error 2018 could not convert string to float: '-'
