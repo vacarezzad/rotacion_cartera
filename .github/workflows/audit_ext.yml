@@ -1,0 +1,29 @@
+name: Auditoría - fuentes externas
+
+on:
+  push:
+    branches: ["claude/project-thread-b8ny99"]
+    paths: ["audit/ext/fetch_ext.py", "audit/ext/REQUEST"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --no-cache-dir pandas numpy requests yfinance
+      - run: python audit/ext/fetch_ext.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add audit/ext/data
+          git commit -m "auditoría: fuentes externas [skip ci]" || echo "sin cambios"
+          git push
