@@ -1,0 +1,12 @@
+  walk-forward LGBM (30 activos, 171,131 filas)
+  walk-forward Ridge
+preds: 106,139 filas, 2012-01-03 a 2026-12-03 (88s)
+                                                     CAGR  Sharpe   MaxDD     Vol  Sortino  Calmar  %Trim_pos
+README (publicado)                                 0.4810  1.3200 -0.3700     NaN      NaN     NaN        NaN
+results_30e/u30e_resumen.csv (pkl no versionado)   0.4814  1.3222 -0.3646     NaN      NaN     NaN        NaN
+Reproducción: motor original run_weights           0.4344  1.2287 -0.4433  0.3420   1.8112  0.9798     0.7288
+Reproducción: motor independiente audit/engine.py  0.4344  1.2287 -0.4433  0.3420   1.8112  0.9798     0.7288
+B&H EW30 (motor original, mensual sin costos)      0.2602  1.2681 -0.3089  0.1984   1.8296  0.8423     0.8136
+fin de datos: 2026-12-03  máx dif diaria motores: 0.0
+correlación de retornos diarios publicada vs reproducida: 0.9814
+total 92s

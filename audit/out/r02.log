@@ -1,0 +1,23 @@
+[base 0,94%] aleatorio CAGR p5/p50/p95 = 0.109/0.172/0.244; estrategia 0.434 -> percentil 1.000
+[stress 2,00%] aleatorio CAGR p5/p50/p95 = 0.037/0.097/0.164; estrategia 0.385 -> percentil 1.000
+                                      estrategia  CAGR   Vol  Sharpe  Sortino  MaxDD  Calmar  %Trim_pos  turnover_anual  dCAGR_vs_SPY  IR_vs_SPY  %Trim_>SPY  dCAGR_vs_EW  IR_vs_EW  %Trim_>EW
+                  1 SPY buy&hold (retorno total) 0.140 0.160   0.806    1.119 -0.320   0.438      0.780           0.067         0.000        NaN       0.000       -0.109    -1.210      0.220
+2 B&H equiponderado universo (rebal. trimestral) 0.249 0.199   1.145    1.622 -0.303   0.822      0.797           0.505         0.109      1.210       0.780        0.000       NaN      0.000
+                            3 Momentum 12-1 top5 0.353 0.327   1.046    1.501 -0.429   0.824      0.729           2.541         0.213      0.883       0.627        0.104     0.579      0.610
+           4 Momentum relativo a SPY (dual) top5 0.353 0.327   1.046    1.501 -0.429   0.824      0.729           2.541         0.213      0.883       0.627        0.104     0.579      0.610
+                               5 E4 sin sorpresa 0.452 0.342   1.218    1.789 -0.438   1.031      0.780           2.831         0.311      1.091       0.627        0.203     0.889      0.542
+                               6 Sorpresa sin E4 0.310 0.296   1.012    1.466 -0.415   0.747      0.763           3.754         0.170      0.811       0.661        0.061     0.430      0.576
+                    7 E4 + sorpresa (estrategia) 0.434 0.342   1.183    1.740 -0.443   0.979      0.729           3.248         0.294      1.047       0.678        0.185     0.848      0.593
+           8 Ranking aleatorio (mediana de 1000) 0.172 0.201   0.816    1.136 -0.339   0.507      0.780             NaN         0.032      0.390       0.542       -0.077    -1.449      0.017
+                    9 Top5 por retorno pasado 3m 0.343 0.325   1.026    1.506 -0.419   0.819      0.695           5.137         0.203      0.823       0.644        0.094     0.512      0.627
+costos                                            base 0,94%  conservador 1,50%  optimista 0,50%  stress 2,00%
+estrategia                                                                                                    
+1 SPY buy&hold (retorno total)                         0.140              0.140            0.141         0.139
+2 B&H equiponderado universo (rebal. trimestral)       0.249              0.246            0.252         0.242
+3 Momentum 12-1 top5                                   0.353              0.334            0.369         0.317
+4 Momentum relativo a SPY (dual) top5                  0.353              0.334            0.369         0.317
+5 E4 sin sorpresa                                      0.452              0.429            0.470         0.408
+6 Sorpresa sin E4                                      0.310              0.282            0.332         0.258
+7 E4 + sorpresa (estrategia)                           0.434              0.408            0.455         0.385
+8 Ranking aleatorio (mediana de 1000)                  0.172                NaN              NaN         0.097
+9 Top5 por retorno pasado 3m                           0.343              0.304            0.374         0.270
