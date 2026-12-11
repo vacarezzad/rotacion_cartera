@@ -180,53 +180,41 @@
  },
  "quarterly_income": {
   "2026-09-30": {
-   "Total Revenue": 32962000000.0,
    "Gross Profit": 17691000000.0,
    "Operating Income": 12925000000.0,
-   "Net Income": 7740000000.0,
-   "Diluted EPS": 1.2
+   "Net Income": 7740000000.0
   },
   "2026-06-30": {
-   "Total Revenue": 33607000000.0,
    "Gross Profit": 19493000000.0,
    "Operating Income": 14553000000.0,
-   "Net Income": 10428000000.0,
-   "Diluted EPS": 1.618158
+   "Net Income": 10428000000.0
   },
   "2026-03-31": {
-   "Total Revenue": 23483197265.995823,
    "Gross Profit": 11316119232.959938,
    "Operating Income": 6808050123.409911,
-   "Net Income": 6201442946.648946,
-   "Diluted EPS": 0.962305
+   "Net Income": 6201442946.648946
   },
   "2025-12-31": {
-   "Total Revenue": 23608000000.0,
    "Gross Profit": 10842000000.0,
    "Operating Income": 7283000000.0,
-   "Net Income": 2899000000.0,
-   "Diluted EPS": null
+   "Net Income": 2899000000.0
   },
   "2025-09-30": {
-   "Total Revenue": 23477000000.0,
    "Gross Profit": 11217000000.0,
    "Operating Income": 7732000000.0,
-   "Net Income": 6027000000.0,
-   "Diluted EPS": 0.94
+   "Net Income": 6027000000.0
   },
   "2025-06-30": {
-   "Total Revenue": null,
    "Gross Profit": null,
    "Operating Income": null,
-   "Net Income": null,
-   "Diluted EPS": 0.734595
+   "Net Income": null
   }
  },
  "eps_trend": {
   "0q": {
-   "current": 1.11832,
-   "7daysAgo": 1.22968,
-   "30daysAgo": 1.48862,
+   "current": 1.1063,
+   "7daysAgo": 1.20968,
+   "30daysAgo": 1.33756,
    "60daysAgo": 1.17949,
    "90daysAgo": 1.08171,
    "currency": "USD",
@@ -263,19 +251,19 @@
  "growth_estimates": {
   "0q": {
    "stockTrend": null,
-   "indexTrend": 0.3042
+   "indexTrend": 0.3053
   },
   "+1q": {
    "stockTrend": null,
-   "indexTrend": 0.275
+   "indexTrend": 0.2688
   },
   "0y": {
    "stockTrend": 0.7147,
-   "indexTrend": 0.338
+   "indexTrend": 0.3364
   },
   "+1y": {
    "stockTrend": -0.14729999,
-   "indexTrend": 0.1675
+   "indexTrend": 0.169
   },
   "LTG": {
    "stockTrend": null,

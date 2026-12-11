@@ -179,47 +179,30 @@
   }
  },
  "quarterly_income": {
-  "2026-10-31": {
-   "Total Revenue": null,
-   "Gross Profit": null,
-   "Operating Income": null,
-   "Net Income": null,
-   "Diluted EPS": 0.62
-  },
   "2026-07-31": {
-   "Total Revenue": 187937000000.0,
    "Gross Profit": 49133000000.0,
    "Operating Income": 9383000000.0,
-   "Net Income": 6366000000.0,
-   "Diluted EPS": 0.8
+   "Net Income": 6366000000.0
   },
   "2026-04-30": {
-   "Total Revenue": 177751000000.0,
    "Gross Profit": 44693000000.0,
    "Operating Income": 7493000000.0,
-   "Net Income": 5330000000.0,
-   "Diluted EPS": 0.67
+   "Net Income": 5330000000.0
   },
   "2026-01-31": {
-   "Total Revenue": 190656000000.0,
    "Gross Profit": 47041000000.0,
    "Operating Income": 8708000000.0,
-   "Net Income": 4237000000.0,
-   "Diluted EPS": 0.53
+   "Net Income": 4237000000.0
   },
   "2025-10-31": {
-   "Total Revenue": 179496000000.0,
    "Gross Profit": 44790000000.0,
    "Operating Income": 6696000000.0,
-   "Net Income": 6143000000.0,
-   "Diluted EPS": 0.77
+   "Net Income": 6143000000.0
   },
   "2025-07-31": {
-   "Total Revenue": 177402000000.0,
    "Gross Profit": 44631000000.0,
    "Operating Income": 7286000000.0,
-   "Net Income": 7026000000.0,
-   "Diluted EPS": null
+   "Net Income": 7026000000.0
   }
  },
  "eps_trend": {
@@ -263,19 +246,19 @@
  "growth_estimates": {
   "0q": {
    "stockTrend": 0.0478,
-   "indexTrend": 0.3042
+   "indexTrend": 0.3053
   },
   "+1q": {
    "stockTrend": 0.11270001,
-   "indexTrend": 0.275
+   "indexTrend": 0.2688
   },
   "0y": {
    "stockTrend": 0.094,
-   "indexTrend": 0.338
+   "indexTrend": 0.3364
   },
   "+1y": {
    "stockTrend": 0.1172,
-   "indexTrend": 0.1675
+   "indexTrend": 0.169
   },
   "LTG": {
    "stockTrend": null,
