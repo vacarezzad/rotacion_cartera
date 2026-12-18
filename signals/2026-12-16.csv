@@ -1,0 +1,31 @@
+puesto,ticker,score,E4,sorpresa_%,ret_3m,dist_max_52s,en_cartera,semaforo,contexto
+1,MRNA,1.0,1.0,50.0,0.39703923717799294,-0.17907062453531597,✅,🔴,Calidad contable baja (SEC EDGAR); Analistas bajan el EPS estimado 2% en 30 días; Sin ganancias esperadas (P/E forward negativo); Margen operativo negativo; Precio objetivo de consenso 35% debajo del precio actual
+2,INTC,0.904,0.883,30.29,-0.5068933775672781,-0.6193415549972817,✅,🟡,Precio objetivo de consenso 49% arriba del precio actual
+3,AMD,0.859,0.883,7.44,-0.166284486067106,-0.30022169952229505,✅,🟡,
+4,NVDA,0.814,0.783,8.28,-0.43705189903885566,-0.4838779859415028,✅,🟢,Calidad contable alta (SEC EDGAR); Analistas suben el EPS estimado 5% en 30 días; Precio objetivo de consenso 68% arriba del precio actual
+5,MRVL,0.805,0.95,0.82,-0.3388238334860977,-0.496811159563489,✅,🟢,Calidad contable alta (SEC EDGAR); Analistas suben el EPS estimado 18% en 30 días; Precio objetivo de consenso 44% arriba del precio actual
+6,GLOB,0.771,0.917,0.24,0.04479188974291026,-0.43973852416517156,,🟡,Precio objetivo de consenso 36% arriba del precio actual
+7,PBR,0.709,0.75,2.52,-0.2584778293442068,-0.40644210262200475,,🟡,Precio objetivo de consenso 32% arriba del precio actual
+8,UNH,0.707,0.558,13.26,-0.09100270640206509,-0.2135556232132051,,🟡,Calidad contable baja (SEC EDGAR); Precio objetivo de consenso 33% arriba del precio actual
+9,VIST,0.661,0.783,-7.29,-0.3384258447258448,-0.38801261829653,,🟡,Precio objetivo de consenso 78% arriba del precio actual
+10,TSLA,0.638,0.55,6.4,-0.007209213308272622,-0.25785907918409523,,🔴,Calidad contable baja (SEC EDGAR)
+11,ASML,0.636,0.533,9.86,-0.18313903848983448,-0.32999462700487936,,🟡,Precio objetivo de consenso 42% arriba del precio actual
+12,AVGO,0.616,0.583,2.14,0.04041685824725616,-0.24848171916015083,,🟡,Calidad contable alta (SEC EDGAR)
+13,ORCL,0.58,0.483,7.96,-0.25070865586481617,-0.5437100975650273,,🟡,Precio objetivo de consenso 70% arriba del precio actual
+14,MELI,0.57,0.7,-4.75,-0.2228948804208285,-0.3819694967320262,,🟢,Calidad contable alta (SEC EDGAR); Precio objetivo de consenso 47% arriba del precio actual
+15,META,0.568,0.742,-29.33,-0.004904575429744318,-0.1275246063206078,,🟡,
+16,IBM,0.555,0.533,2.71,0.13405444861727922,-0.17517981632122104,,🟡,
+17,MSFT,0.436,0.292,3.59,-0.14996328008118132,-0.23874455757532398,,🟢,Calidad contable alta (SEC EDGAR); Precio objetivo de consenso 45% arriba del precio actual
+18,TSM,0.423,0.433,1.67,-0.222706542163712,-0.3115720554075315,,🟡,Precio objetivo de consenso 66% arriba del precio actual
+19,AAPL,0.391,0.267,5.8,-0.030213247273692123,-0.08916718133958668,,🔴,Calidad contable baja (SEC EDGAR)
+20,GOOGL,0.359,0.467,-29.54,-0.2335669021871396,-0.3379975767625283,,🟡,Precio objetivo de consenso 40% arriba del precio actual
+21,AMZN,0.354,0.383,-3.47,-0.0035829809818623826,-0.11875923282287004,,🟡,
+22,KO,0.327,0.25,3.3,0.06356334925488683,-0.05853052321100316,,🟡,
+23,JPM,0.312,0.275,-3.24,-0.15986706422312436,-0.19637760468344756,,🟡,
+24,QQQ,0.262,0.233,,-0.10784213851045799,-0.158913165482789,,⚪,ETF
+25,GLD,0.262,0.233,,-0.1588261657354968,-0.3242790884163632,,⚪,ETF
+26,BABA,0.239,0.267,-26.53,-0.23604203762629405,-0.5277032494968419,,🟡,Precio objetivo de consenso 85% arriba del precio actual
+27,WMT,0.225,0.217,2.16,0.1205931639369533,-0.10615030559735361,,🟡,
+28,MCD,0.195,0.175,5.63,0.13066454731769928,-0.160104478667909,,🟡,
+29,PEP,0.182,0.192,1.95,0.02917332695916386,-0.16859213430037923,,🟡,
+30,V,0.139,0.183,1.14,0.13463499950940627,-0.047211884728436626,,🟡,

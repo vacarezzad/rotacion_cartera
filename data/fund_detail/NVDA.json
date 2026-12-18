@@ -179,86 +179,103 @@
   }
  },
  "quarterly_income": {
+  "2026-10-31": {
+   "Total Revenue": 115844000000.0,
+   "Gross Profit": null,
+   "Operating Income": null,
+   "Net Income": null,
+   "Diluted EPS": 2.7
+  },
   "2026-07-31": {
+   "Total Revenue": 96221000000.0,
    "Gross Profit": 72142000000.0,
    "Operating Income": 63734000000.0,
-   "Net Income": 59688000000.0
+   "Net Income": 59688000000.0,
+   "Diluted EPS": 2.46
   },
   "2026-04-30": {
+   "Total Revenue": 81615000000.0,
    "Gross Profit": 61157000000.0,
    "Operating Income": 53536000000.0,
-   "Net Income": 58321000000.0
+   "Net Income": 58321000000.0,
+   "Diluted EPS": 2.39
   },
   "2026-01-31": {
+   "Total Revenue": 68127000000.0,
    "Gross Profit": 51093000000.0,
    "Operating Income": 44299000000.0,
-   "Net Income": 42960000000.0
+   "Net Income": 42960000000.0,
+   "Diluted EPS": 1.76
   },
   "2025-10-31": {
+   "Total Revenue": 57006000000.0,
    "Gross Profit": 41849000000.0,
    "Operating Income": 36010000000.0,
-   "Net Income": 31910000000.0
+   "Net Income": 31910000000.0,
+   "Diluted EPS": 1.3
   },
   "2025-07-31": {
+   "Total Revenue": null,
    "Gross Profit": 33853000000.0,
    "Operating Income": 28440000000.0,
-   "Net Income": 26422000000.0
+   "Net Income": 26422000000.0,
+   "Diluted EPS": null
   }
  },
  "eps_trend": {
   "0q": {
-   "current": 2.86961,
-   "7daysAgo": 2.87956,
-   "30daysAgo": 2.75174,
+   "current": 2.86706,
+   "7daysAgo": 2.86984,
+   "30daysAgo": 2.75911,
    "60daysAgo": 2.74622,
    "90daysAgo": 2.74328,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1q": {
-   "current": 3.30379,
-   "7daysAgo": 3.31593,
-   "30daysAgo": 3.20413,
+   "current": 3.29979,
+   "7daysAgo": 3.30414,
+   "30daysAgo": 3.20662,
    "60daysAgo": 3.20003,
    "90daysAgo": 3.17003,
    "currency": "USD",
    "methodology": "normalized"
   },
   "0y": {
-   "current": 9.65568,
-   "7daysAgo": 9.65616,
-   "30daysAgo": 9.31667,
+   "current": 9.64922,
+   "7daysAgo": 9.65001,
+   "30daysAgo": 9.33406,
    "60daysAgo": 9.31242,
-   "90daysAgo": 9.30456,
+   "90daysAgo": 9.30687,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1y": {
-   "current": 16.65307,
-   "7daysAgo": 16.65438,
-   "30daysAgo": 15.94449,
+   "current": 16.62243,
+   "7daysAgo": 16.61801,
+   "30daysAgo": 15.86091,
    "60daysAgo": 15.9146,
-   "90daysAgo": 15.56753,
+   "90daysAgo": 15.61489,
    "currency": "USD",
    "methodology": "normalized"
   }
  },
  "growth_estimates": {
   "0q": {
-   "stockTrend": 0.7714,
-   "indexTrend": 0.3053
+   "stockTrend": 0.7698,
+   "indexTrend": 0.3059
   },
   "+1q": {
-   "stockTrend": 0.76669997,
-   "indexTrend": 0.2688
+   "stockTrend": 0.7646,
+   "indexTrend": 0.2689
   },
   "0y": {
-   "stockTrend": 1.0243,
-   "indexTrend": 0.3364
+   "stockTrend": 1.0229,
+   "indexTrend": 0.3366
   },
   "+1y": {
-   "stockTrend": 0.72470003,
-   "indexTrend": 0.169
+   "stockTrend": 0.72269994,
+   "indexTrend": 0.1665
   },
   "LTG": {
    "stockTrend": null,
