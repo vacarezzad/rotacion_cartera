@@ -21,24 +21,24 @@
    "Surprise(%)": 12.37
   },
   "2026-02-13 07:00:00-05:00": {
-   "EPS Estimate": -2.6,
+   "EPS Estimate": -2.64,
    "Reported EPS": -2.11,
-   "Surprise(%)": 18.88
+   "Surprise(%)": 20.18
   },
   "2025-11-06 07:00:00-05:00": {
-   "EPS Estimate": -2.18,
+   "EPS Estimate": -2.16,
    "Reported EPS": -0.51,
-   "Surprise(%)": 76.6
+   "Surprise(%)": 76.42
   },
   "2025-08-01 07:00:00-04:00": {
-   "EPS Estimate": -2.97,
+   "EPS Estimate": -3.0,
    "Reported EPS": -2.13,
-   "Surprise(%)": 28.28
+   "Surprise(%)": 28.96
   },
   "2025-05-01 06:00:00-04:00": {
-   "EPS Estimate": -3.18,
+   "EPS Estimate": -3.11,
    "Reported EPS": -2.52,
-   "Surprise(%)": 20.69
+   "Surprise(%)": 18.89
   }
  },
  "upgrades_downgrades": {
@@ -225,36 +225,36 @@
  "eps_trend": {
   "0q": {
    "current": -2.11551,
-   "7daysAgo": -2.13479,
+   "7daysAgo": -2.11551,
    "30daysAgo": -2.13479,
-   "60daysAgo": -1.74238,
+   "60daysAgo": -1.86156,
    "90daysAgo": -1.74156,
    "currency": "USD",
    "methodology": "gaap"
   },
   "+1q": {
-   "current": -1.75512,
+   "current": -1.873,
    "7daysAgo": -1.75512,
    "30daysAgo": -1.75512,
-   "60daysAgo": -1.85,
+   "60daysAgo": -1.8482,
    "90daysAgo": -1.848,
    "currency": "USD",
    "methodology": "gaap"
   },
   "0y": {
-   "current": -7.22984,
-   "7daysAgo": -7.24458,
+   "current": -7.22247,
+   "7daysAgo": -7.22984,
    "30daysAgo": -7.29196,
-   "60daysAgo": -8.3817,
+   "60daysAgo": -8.49442,
    "90daysAgo": -8.3833,
    "currency": "USD",
    "methodology": "gaap"
   },
   "+1y": {
-   "current": -4.35337,
-   "7daysAgo": -4.33037,
+   "current": -4.34287,
+   "7daysAgo": -4.35337,
    "30daysAgo": -4.44656,
-   "60daysAgo": -4.77799,
+   "60daysAgo": -4.87548,
    "90daysAgo": -4.78698,
    "currency": "USD",
    "methodology": "gaap"
@@ -263,19 +263,19 @@
  "growth_estimates": {
   "0q": {
    "stockTrend": -0.0423,
-   "indexTrend": 0.3059
+   "indexTrend": 0.3048
   },
   "+1q": {
-   "stockTrend": 0.4659,
-   "indexTrend": 0.2689
+   "stockTrend": 0.4007,
+   "indexTrend": 0.2702
   },
   "0y": {
-   "stockTrend": 0.0029,
-   "indexTrend": 0.3366
+   "stockTrend": 0.004,
+   "indexTrend": 0.3343
   },
   "+1y": {
-   "stockTrend": 0.4365,
-   "indexTrend": 0.1665
+   "stockTrend": 0.4376,
+   "indexTrend": 0.1683
   },
   "LTG": {
    "stockTrend": null,

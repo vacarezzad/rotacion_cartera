@@ -1,7 +1,7 @@
 {
  "earnings_dates": {
   "2027-01-27 16:00:00-05:00": {
-   "EPS Estimate": 0.51,
+   "EPS Estimate": 0.5,
    "Reported EPS": null,
    "Surprise(%)": null
   },
@@ -224,58 +224,58 @@
  },
  "eps_trend": {
   "0q": {
-   "current": 0.50687,
+   "current": 0.50388,
    "7daysAgo": 0.5033,
    "30daysAgo": 0.49897,
-   "60daysAgo": 0.4856,
+   "60daysAgo": 0.49431,
    "90daysAgo": 0.49376,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1q": {
-   "current": 0.45533,
+   "current": 0.45933,
    "7daysAgo": 0.45533,
    "30daysAgo": 0.46,
-   "60daysAgo": 0.53091,
+   "60daysAgo": 0.46,
    "90daysAgo": 0.52414,
    "currency": "USD",
    "methodology": "normalized"
   },
   "0y": {
-   "current": 1.73048,
+   "current": 1.72755,
    "7daysAgo": 1.72745,
    "30daysAgo": 1.72424,
-   "60daysAgo": 1.74386,
+   "60daysAgo": 1.75579,
    "90daysAgo": 1.77518,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1y": {
-   "current": 2.16833,
+   "current": 2.16031,
    "7daysAgo": 2.16499,
    "30daysAgo": 2.15922,
-   "60daysAgo": 2.2644,
-   "90daysAgo": 2.29264,
+   "60daysAgo": 2.18911,
+   "90daysAgo": 2.29233,
    "currency": "USD",
    "methodology": "normalized"
   }
  },
  "growth_estimates": {
   "0q": {
-   "stockTrend": 0.0137,
-   "indexTrend": 0.3059
+   "stockTrend": 0.0078,
+   "indexTrend": 0.3048
   },
   "+1q": {
-   "stockTrend": 0.1106,
-   "indexTrend": 0.2689
+   "stockTrend": 0.120299995,
+   "indexTrend": 0.2702
   },
   "0y": {
-   "stockTrend": 0.0425,
-   "indexTrend": 0.3366
+   "stockTrend": 0.040700004,
+   "indexTrend": 0.3343
   },
   "+1y": {
-   "stockTrend": 0.253,
-   "indexTrend": 0.1665
+   "stockTrend": 0.2505,
+   "indexTrend": 0.1683
   },
   "LTG": {
    "stockTrend": null,

@@ -1,7 +1,7 @@
 {
  "earnings_dates": {
-  "2027-01-12 08:00:00-05:00": {
-   "EPS Estimate": 2.37,
+  "2027-01-15 08:00:00-05:00": {
+   "EPS Estimate": 2.4,
    "Reported EPS": null,
    "Surprise(%)": null
   },
@@ -217,58 +217,58 @@
  },
  "eps_trend": {
   "0q": {
-   "current": 2.36713,
-   "7daysAgo": 2.27046,
+   "current": 2.40127,
+   "7daysAgo": 2.26959,
    "30daysAgo": 2.27275,
-   "60daysAgo": 2.26002,
+   "60daysAgo": 2.26093,
    "90daysAgo": 2.10279,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1q": {
-   "current": 8.21578,
-   "7daysAgo": 8.1859,
-   "30daysAgo": 8.16815,
-   "60daysAgo": 8.17065,
-   "90daysAgo": 8.12298,
+   "current": 8.23021,
+   "7daysAgo": 8.18414,
+   "30daysAgo": 8.18649,
+   "60daysAgo": 8.17565,
+   "90daysAgo": 8.11654,
    "currency": "USD",
    "methodology": "normalized"
   },
   "0y": {
-   "current": 20.6886,
-   "7daysAgo": 20.6075,
-   "30daysAgo": 20.51936,
-   "60daysAgo": 20.5602,
+   "current": 20.71206,
+   "7daysAgo": 20.60676,
+   "30daysAgo": 20.61009,
+   "60daysAgo": 20.58894,
    "90daysAgo": 19.86706,
    "currency": "USD",
    "methodology": "normalized"
   },
   "+1y": {
-   "current": 23.61761,
-   "7daysAgo": 23.45884,
-   "30daysAgo": 23.33072,
-   "60daysAgo": 23.22918,
-   "90daysAgo": 22.61096,
+   "current": 23.63418,
+   "7daysAgo": 23.45847,
+   "30daysAgo": 23.4635,
+   "60daysAgo": 23.27457,
+   "90daysAgo": 22.61019,
    "currency": "USD",
    "methodology": "normalized"
   }
  },
  "growth_estimates": {
   "0q": {
-   "stockTrend": 0.12189999,
-   "indexTrend": 0.3059
+   "stockTrend": 0.138,
+   "indexTrend": 0.3048
   },
   "+1q": {
-   "stockTrend": 0.1363,
-   "indexTrend": 0.2689
+   "stockTrend": 0.1383,
+   "indexTrend": 0.2702
   },
   "0y": {
-   "stockTrend": 0.26540002,
-   "indexTrend": 0.3366
+   "stockTrend": 0.26680002,
+   "indexTrend": 0.3343
   },
   "+1y": {
-   "stockTrend": 0.1416,
-   "indexTrend": 0.1665
+   "stockTrend": 0.14109999,
+   "indexTrend": 0.1683
   },
   "LTG": {
    "stockTrend": null,

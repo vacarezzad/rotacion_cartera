@@ -263,19 +263,19 @@
  "growth_estimates": {
   "0q": {
    "stockTrend": 7.7374,
-   "indexTrend": 0.3059
+   "indexTrend": 0.3048
   },
   "+1q": {
    "stockTrend": 3.7870998,
-   "indexTrend": 0.2689
+   "indexTrend": 0.2702
   },
   "0y": {
    "stockTrend": 2.4059,
-   "indexTrend": 0.3366
+   "indexTrend": 0.3343
   },
   "+1y": {
    "stockTrend": 0.1238,
-   "indexTrend": 0.1665
+   "indexTrend": 0.1683
   },
   "LTG": {
    "stockTrend": null,

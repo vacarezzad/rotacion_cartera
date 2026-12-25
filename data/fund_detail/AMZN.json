@@ -31,14 +31,14 @@
    "Surprise(%)": 25.2
   },
   "2025-07-31 16:00:00-04:00": {
-   "EPS Estimate": 1.33,
+   "EPS Estimate": 1.32,
    "Reported EPS": 1.68,
-   "Surprise(%)": 26.13
+   "Surprise(%)": 27.19
   },
   "2025-05-01 16:00:00-04:00": {
    "EPS Estimate": 1.36,
    "Reported EPS": 1.59,
-   "Surprise(%)": 17.08
+   "Surprise(%)": 16.77
   }
  },
  "upgrades_downgrades": {
@@ -224,38 +224,38 @@
  },
  "eps_trend": {
   "0q": {
-   "current": 2.39428,
-   "7daysAgo": 2.3947,
-   "30daysAgo": 2.39666,
-   "60daysAgo": 2.44509,
+   "current": 2.39362,
+   "7daysAgo": 2.39428,
+   "30daysAgo": 2.39514,
+   "60daysAgo": 2.44778,
    "90daysAgo": 2.43607,
    "currency": "USD",
    "methodology": "gaap"
   },
   "+1q": {
    "current": 2.3004,
-   "7daysAgo": 2.30331,
-   "30daysAgo": 2.29664,
-   "60daysAgo": 2.36191,
-   "90daysAgo": 2.36458,
+   "7daysAgo": 2.3004,
+   "30daysAgo": 2.29698,
+   "60daysAgo": 2.3607,
+   "90daysAgo": 2.3525,
    "currency": "USD",
    "methodology": "gaap"
   },
   "0y": {
-   "current": 12.79585,
-   "7daysAgo": 12.79626,
-   "30daysAgo": 12.79981,
-   "60daysAgo": 12.92299,
-   "90daysAgo": 12.90614,
+   "current": 12.79863,
+   "7daysAgo": 12.79585,
+   "30daysAgo": 12.79857,
+   "60daysAgo": 12.92537,
+   "90daysAgo": 12.90131,
    "currency": "USD",
    "methodology": "gaap"
   },
   "+1y": {
-   "current": 10.69057,
-   "7daysAgo": 10.69166,
-   "30daysAgo": 10.69795,
-   "60daysAgo": 10.57683,
-   "90daysAgo": 10.50859,
+   "current": 10.69616,
+   "7daysAgo": 10.69057,
+   "30daysAgo": 10.67043,
+   "60daysAgo": 10.5832,
+   "90daysAgo": 10.52082,
    "currency": "USD",
    "methodology": "gaap"
   }
@@ -263,19 +263,19 @@
  "growth_estimates": {
   "0q": {
    "stockTrend": 0.2775,
-   "indexTrend": 0.3059
+   "indexTrend": 0.3048
   },
   "+1q": {
    "stockTrend": 0.4782,
-   "indexTrend": 0.2689
+   "indexTrend": 0.2702
   },
   "0y": {
    "stockTrend": 0.3393,
-   "indexTrend": 0.3366
+   "indexTrend": 0.3343
   },
   "+1y": {
    "stockTrend": 0.1384,
-   "indexTrend": 0.1665
+   "indexTrend": 0.1683
   },
   "LTG": {
    "stockTrend": null,

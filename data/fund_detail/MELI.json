@@ -16,29 +16,29 @@
    "Surprise(%)": 3.39
   },
   "2026-05-07 16:00:00-04:00": {
-   "EPS Estimate": 8.2,
+   "EPS Estimate": 8.47,
    "Reported EPS": 8.23,
-   "Surprise(%)": 0.35
+   "Surprise(%)": -2.88
   },
   "2026-02-24 16:00:00-05:00": {
-   "EPS Estimate": 11.44,
+   "EPS Estimate": 11.43,
    "Reported EPS": 11.03,
-   "Surprise(%)": -3.56
+   "Surprise(%)": -3.52
   },
   "2025-10-28 20:00:00-04:00": {
-   "EPS Estimate": 9.3,
+   "EPS Estimate": 9.37,
    "Reported EPS": 8.32,
-   "Surprise(%)": -10.51
+   "Surprise(%)": -11.2
   },
   "2025-08-04 16:00:00-04:00": {
-   "EPS Estimate": 11.89,
+   "EPS Estimate": 11.75,
    "Reported EPS": 10.31,
-   "Surprise(%)": -13.26
+   "Surprise(%)": -12.24
   },
   "2025-05-07 16:00:00-04:00": {
-   "EPS Estimate": 8.27,
+   "EPS Estimate": 7.99,
    "Reported EPS": 9.74,
-   "Surprise(%)": 17.75
+   "Surprise(%)": 21.9
   }
  },
  "upgrades_downgrades": {
@@ -256,19 +256,19 @@
  "growth_estimates": {
   "0q": {
    "stockTrend": -0.091000006,
-   "indexTrend": 0.3059
+   "indexTrend": 0.3048
   },
   "+1q": {
    "stockTrend": 0.16770001,
-   "indexTrend": 0.2689
+   "indexTrend": 0.2702
   },
   "0y": {
    "stockTrend": -0.0694,
-   "indexTrend": 0.3366
+   "indexTrend": 0.3343
   },
   "+1y": {
    "stockTrend": 0.4354,
-   "indexTrend": 0.1665
+   "indexTrend": 0.1683
   },
   "LTG": {
    "stockTrend": null,
